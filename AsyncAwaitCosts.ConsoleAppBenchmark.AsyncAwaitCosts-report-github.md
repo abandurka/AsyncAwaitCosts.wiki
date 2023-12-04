@@ -10,20 +10,20 @@ Job=ShortRun-.NET 8.0  Runtime=.NET 8.0  IterationCount=3
 LaunchCount=1  WarmupCount=3  
 
 ```
-| Method                       | N   | Mean          | Error         | StdDev       | Ratio  | RatioSD | Gen0   | Allocated | Alloc Ratio |
-|----------------------------- |---- |--------------:|--------------:|-------------:|-------:|--------:|-------:|----------:|------------:|
-| **ReturnAwaitedTask**            | **20**  |  **16,346.09 ns** |  **9,764.191 ns** |   **535.208 ns** | **184.59** |    **6.40** | **0.0610** |    **5552 B** |          **NA** |
-| ReturnDoubleAwaitedTask      | 20  |  19,530.56 ns |  7,480.883 ns |   410.052 ns | 220.53 |    4.05 | 0.0916 |    7636 B |          NA |
-| ReturnDoubleTaskWithoutAwait | 20  |  10,771.97 ns | 20,268.612 ns | 1,110.991 ns | 121.61 |   12.21 |      - |    3472 B |          NA |
-| ReturnTaskWithoutAwait       | 20  |  10,685.61 ns | 15,392.508 ns |   843.715 ns | 120.67 |    9.76 | 0.0305 |    3472 B |          NA |
-| ReturnTaskFromResult         | 20  |     329.73 ns |     78.082 ns |     4.280 ns |   3.72 |    0.04 | 0.0176 |    1512 B |          NA |
-| ReturnResultWithAsyncWord    | 20  |     544.47 ns |     63.975 ns |     3.507 ns |   6.15 |    0.03 | 0.0172 |    1512 B |          NA |
-| For                          | 20  |      88.56 ns |      4.348 ns |     0.238 ns |   1.00 |    0.00 |      - |         - |          NA |
-|                              |     |               |               |              |        |         |        |           |             |
-| **ReturnAwaitedTask**            | **200** | **157,575.49 ns** | **43,944.231 ns** | **2,408.732 ns** |  **97.76** |    **1.79** | **0.4883** |   **54572 B** |          **NA** |
-| ReturnDoubleAwaitedTask      | 200 | 187,582.63 ns | 42,767.927 ns | 2,344.254 ns | 116.37 |    1.01 | 0.7324 |   75371 B |          NA |
-| ReturnDoubleTaskWithoutAwait | 200 |  96,851.93 ns | 14,201.155 ns |   778.413 ns |  60.09 |    0.51 | 0.3662 |   33776 B |          NA |
-| ReturnTaskWithoutAwait       | 200 |  96,542.03 ns |  3,164.101 ns |   173.435 ns |  59.90 |    0.31 | 0.3662 |   33776 B |          NA |
-| ReturnTaskFromResult         | 200 |   3,632.40 ns |  1,499.349 ns |    82.184 ns |   2.25 |    0.06 | 0.1678 |   14472 B |          NA |
-| ReturnResultWithAsyncWord    | 200 |   5,307.43 ns |    369.843 ns |    20.272 ns |   3.29 |    0.02 | 0.1678 |   14472 B |          NA |
-| For                          | 200 |   1,611.86 ns |    112.003 ns |     6.139 ns |   1.00 |    0.00 |      - |         - |          NA |
+| Method                       | N   | Mean          | Error         | StdDev     | Ratio  | RatioSD | Gen0   | Allocated | Alloc Ratio |
+|----------------------------- |---- |--------------:|--------------:|-----------:|-------:|--------:|-------:|----------:|------------:|
+| **ReturnAwaitedTask**            | **20**  |  **16,611.58 ns** | **15,604.072 ns** | **855.312 ns** | **187.96** |    **9.99** | **0.0610** |    **5552 B** |          **NA** |
+| ReturnDoubleAwaitedTask      | 20  |  20,359.22 ns | 14,010.377 ns | 767.956 ns | 230.35 |    8.75 | 0.0916 |    7634 B |          NA |
+| ReturnDoubleTaskWithoutAwait | 20  |  11,305.49 ns |  5,402.995 ns | 296.156 ns | 127.91 |    3.21 | 0.0305 |    3472 B |          NA |
+| ReturnTaskWithoutAwait       | 20  |  10,467.80 ns | 10,697.192 ns | 586.349 ns | 118.43 |    6.45 | 0.0305 |    3472 B |          NA |
+| ReturnTaskFromResult         | 20  |     328.22 ns |      4.699 ns |   0.258 ns |   3.71 |    0.01 | 0.0176 |    1512 B |          NA |
+| ReturnResultWithAsyncWord    | 20  |     496.36 ns |    165.898 ns |   9.093 ns |   5.62 |    0.09 | 0.0172 |    1512 B |          NA |
+| For                          | 20  |      88.38 ns |      2.620 ns |   0.144 ns |   1.00 |    0.00 |      - |         - |          NA |
+|                              |     |               |               |            |        |         |        |           |             |
+| **ReturnAwaitedTask**            | **200** | **157,727.38 ns** | **12,398.948 ns** | **679.628 ns** |  **98.01** |    **0.81** | **0.4883** |   **54573 B** |          **NA** |
+| ReturnDoubleAwaitedTask      | 200 | 188,632.29 ns | 13,471.884 ns | 738.439 ns | 117.21 |    1.50 | 0.7324 |   75370 B |          NA |
+| ReturnDoubleTaskWithoutAwait | 200 | 101,751.96 ns | 13,396.251 ns | 734.294 ns |  63.23 |    1.08 |      - |   33776 B |          NA |
+| ReturnTaskWithoutAwait       | 200 |  98,923.20 ns | 16,253.728 ns | 890.922 ns |  61.47 |    1.02 | 0.3662 |   33776 B |          NA |
+| ReturnTaskFromResult         | 200 |   3,559.81 ns |    607.285 ns |  33.287 ns |   2.21 |    0.02 | 0.1717 |   14472 B |          NA |
+| ReturnResultWithAsyncWord    | 200 |   5,118.87 ns |    536.883 ns |  29.428 ns |   3.18 |    0.05 | 0.1678 |   14472 B |          NA |
+| For                          | 200 |   1,609.42 ns |    298.865 ns |  16.382 ns |   1.00 |    0.00 |      - |         - |          NA |
